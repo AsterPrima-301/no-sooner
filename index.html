@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Big Man Bazuu 💙</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Trebuchet MS', sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0b3d91,#1976d2,#64b5f6);
+    overflow-y:auto;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:30px 15px;
+}
+
+.stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:1;
+}
+
+.star{
+    position:absolute;
+    color:white;
+    opacity:.8;
+    animation:twinkle 3s infinite ease-in-out;
+}
+
+@keyframes twinkle{
+    0%,100%{
+        opacity:.2;
+        transform:scale(.8);
+    }
+    50%{
+        opacity:1;
+        transform:scale(1.4);
+    }
+}
+
+.container{
+    width:90%;
+    max-width:850px;
+    position:relative;
+    z-index:10;
+}
+
+.card{
+    background:rgba(255,255,255,.97);
+    backdrop-filter:blur(12px);
+    border-radius:28px;
+    padding:35px;
+    box-shadow:0 20px 45px rgba(0,0,0,.25);
+    text-align:center;
+}
+
+.hero-btn{
+    border:none;
+    width:100%;
+    padding:28px;
+    border-radius:22px;
+    background:linear-gradient(45deg,#1565c0,#42a5f5);
+    color:white;
+    cursor:pointer;
+    font-size:1.1rem;
+    line-height:1.8;
+    transition:.3s;
+    box-shadow:0 10px 25px rgba(21,101,192,.35);
+}
+
+.hero-btn:hover{
+    transform:translateY(-3px) scale(1.01);
+}
+
+.content{
+    display:none;
+    margin-top:30px;
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h1{
+    color:#1565c0;
+    margin-bottom:25px;
+}
+
+p{
+    color:#444;
+    line-height:1.9;
+    margin-bottom:18px;
+    text-align:left;
+}
+
+.btn{
+    background:#1976d2;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:50px;
+    margin:10px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0d47a1;
+    transform:translateY(-2px);
+}
+
+.message{
+    display:none;
+    margin-top:25px;
+    padding:22px;
+    background:#e3f2fd;
+    border-radius:18px;
+    text-align:left;
+    color:#0d47a1;
+    line-height:1.8;
+    animation:fadeIn .5s ease;
+}
+
+.floating-heart{
+    display:inline-block;
+    animation:float 2s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-5px);
+    }
+}
+
+.footer{
+    margin-top:20px;
+    color:#5f6368;
+    font-size:.9rem;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars">
+    <div class="star" style="top:8%;left:12%;">✦</div>
+    <div class="star" style="top:18%;left:82%;">✦</div>
+    <div class="star" style="top:32%;left:70%;">✦</div>
+    <div class="star" style="top:48%;left:20%;">✦</div>
+    <div class="star" style="top:63%;left:88%;">✦</div>
+    <div class="star" style="top:72%;left:10%;">✦</div>
+    <div class="star" style="top:84%;left:60%;">✦</div>
+    <div class="star" style="top:90%;left:35%;">✦</div>
+</div>
+
+<div class="container">
+
+```
+<div class="card">
+
+    <button class="hero-btn" onclick="openMessage()">
+        😊 No sooner had I started creating this for you than I found myself smiling the whole time.
+        <br><br>
+        So Big Man Bazuu, you better be smiling too.
+        <br><br>
+        <strong>(Click Me)</strong>
+    </button>
+
+    <div class="content" id="content">
+
+        <h1>Big Man Bazuu 💙</h1>
+
+        <p>
+            First of all, before you start filing a missing person's report,
+            sorry about yesterday it was honestly not my day. I was feeling pretty crappy,
+            had a ridiculously long day and by the time I got home my social
+            battery had packed its bags and left.
+        </p>
+
+        <p>
+            ALSO... I started gym on Monday.
+            Whoever said exercise makes you feel alive was clearly not talking
+            about leg day because currently I move like a retired grandmother
+            carrying shopping bags uphill. Every muscle in my body is sending
+            complaint letters.
+        </p>
+
+        <p>
+            Anyway... I miss you.
+            And before you say anything, yes, I know you miss me too.
+            This is not a debate. The committee has already reached a decision.
+            <span class="floating-heart">💙</span>
+        </p>
+
+        <p>
+            If only I could fly, I'd probably show up at your location,
+            complain dramatically about my gym pain for 45 minutes,
+            steal your attention and then disappear again.
+        </p>
+
+        <p>
+            But since teleportation has not yet been invented...
+            how are you doing, huh? How's your week been?
+            What's going on in the world of Big Man Bazuu?
+        </p>
+
+        <button class="btn" onclick="massageAlert()">
+            🚨 Emergency Massage Request
+        </button>
+
+        <button class="btn" onclick="compensationAlert()">
+            ☎️ Emergency Compensation Package
+        </button>
+
+        <div id="message" class="message"></div>
+
+        <div class="footer">
+            Made with gym pain, missing-you energy and questionable levels of determination.
+        </div>
+
+    </div>
+
+</div>
+```
+
+</div>
+
+<script>
+
+function openMessage() {
+    document.getElementById("content").style.display = "block";
+}
+
+function massageAlert() {
+    document.getElementById("message").style.display = "block";
+
+    document.getElementById("message").innerHTML =
+        "<strong>🚨 Emergency Massage Request 🚨</strong><br><br>" +
+        "Dear Big Man Bazuu, due to recent gym-related poor decision making, the sender is currently operating with approximately 2% mobility. Since you are unfortunately far away and cannot provide an actual massage, your moral support, sympathy, and dramatic concern will be accepted as temporary treatment until further notice.";
+}
+
+function compensationAlert() {
+    document.getElementById("message").style.display = "block";
+
+    document.getElementById("message").innerHTML =
+        "<strong>☎️ Emergency Compensation Package Approved ☎️</strong><br><br>" +
+        "After reviewing the evidence (long day, bad mood, gym suffering, and excessive missing of one Big Man Bazuu), management has concluded that fair compensation shall consist of one long nighttime phone call when I get home. During said call, you may be required to listen to complaints, random stories, dramatic exaggerations, and occasional laughter. Compliance is highly appreciated and strongly encouraged.";
+}
+
+</script>
+
+</body>
+</html>
